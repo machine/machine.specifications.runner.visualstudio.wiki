@@ -1,4 +1,3 @@
 # Internal Project Documentation
 
-* [Continuous Integration](ContinuousIntegration)
-* [Release Process](ReleaseProcess)
+* [Continuous Integration and Release Process](ContinuousIntegrationAndReleaseProcess)
