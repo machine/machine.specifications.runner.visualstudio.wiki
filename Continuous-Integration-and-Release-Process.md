@@ -31,7 +31,7 @@ With the above configuration and let's say build number *5* then the output of t
 3. Download `Machine.VSTestAdapter.vsix` and upload to Visual Studio Gallery
 
 
-# Continous Integration
+# Continuous Integration
 
 ## Overview
 
