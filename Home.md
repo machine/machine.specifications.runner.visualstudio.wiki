@@ -4,4 +4,4 @@
 
 ### Internal Project Documentation
 
-* [Release and Continuous Integration](Continuous-Integration-and-Release-Process)
+* [Release and Continuous Integration](Continuous-Integration-and-Release-Process-for-the-Adapter)
