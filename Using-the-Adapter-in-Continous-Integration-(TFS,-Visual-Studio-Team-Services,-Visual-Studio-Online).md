@@ -20,10 +20,10 @@ That's it. The task will automatically pick up the presence adapter in the packa
 
 2. In the `Execution Options` of the `Visual Studio Test` task set `Run Settings File` to point to the `test.runsettings` file.
 
-Before:
+#### Before:
 
 ![before](images/ci-names-before.jpg)
 
-After:
+#### After:
 
 ![after](images/ci-names-after.jpg)
