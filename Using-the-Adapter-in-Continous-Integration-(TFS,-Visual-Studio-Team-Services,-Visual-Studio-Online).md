@@ -22,4 +22,8 @@ That's it. The task will automatically pick up the presence adapter in the packa
 
 Before:
 
+![/images/ci-names-before.jpg]
+
 After:
+
+![/images/ci-names-after.jpg]
