@@ -7,6 +7,7 @@ The version is controlled in the [`appveyor.yml`](https://github.com/machine-vis
 ```
 environment:
   release_version: '1.7.0-beta2'
+  vsix_version: '1.7.0'
   assembly_version: '1.7.0'
 ```
 
